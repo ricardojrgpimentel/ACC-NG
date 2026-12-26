@@ -97,6 +97,7 @@ if ! $init; then
     $persistLog && set +eu || set +eux
     rm $TMPDIR/.forceoff* 2>/dev/null
     trap - EXIT
+    trap '' HUP INT TERM
     [ -n "$1" ] && exitCode=$1
     [ -n "$2" ] && print "$2"
     $persistLog || exec > /dev/null 2>&1
@@ -585,6 +586,9 @@ if ! $init; then
   set -x
 
 
+  # Call exxit directly: mksh skips the EXIT trap when the signal arrives while
+  # the command it was waiting for is terminated as well.
+  trap 'exxit 143' HUP INT TERM
   misc_stuff "${1-}"
   . $execDir/oem-custom.sh
   src_cfg

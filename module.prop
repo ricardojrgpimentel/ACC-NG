@@ -1,8 +1,8 @@
 id=acc
 domain=vr25
 name=Advanced Charging Controller NG (ACC-NG)
-version=v1.0.9-ng
-versionCode=202610129
+version=v1.0.10-ng
+versionCode=202612260
 author=Ricardo Pimentel; based on ACC by VR25
 description=Charging controller for AccA-NG. Applies charging limits and temperature settings configured in the app and keeps control active in the background.
 updateJson=https://raw.githubusercontent.com/ricardojrgpimentel/ACC-NG/main/module.json

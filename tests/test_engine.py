@@ -71,8 +71,8 @@ class EngineTests(unittest.TestCase):
     def test_lock_cleanup_signals_only_verified_daemon_workers(self):
         for filename in ['uninstall.sh','release-lock.sh']:
             source=(ROOT/'install'/filename).read_text()
-            start=source.index('stop_daemon_holders() {')
-            end=source.index('\n}',start)+len('\n}')
+            start=source.index('ng_daemon_holders() {')
+            end=source.index('\n}',source.index('stop_daemon_holders() {'))+len('\n}')
             with tempfile.TemporaryDirectory() as td:
                 p=pathlib.Path(td)
                 commands={101:b'sh\0/data/adb/vr25/acc/accd.sh\0',
@@ -81,7 +81,7 @@ class EngineTests(unittest.TestCase):
                 for pid,cmd in commands.items():
                     (p/str(pid)).mkdir();(p/str(pid)/'cmdline').write_bytes(cmd)
                 helper=source[start:end].replace('/proc/',td+'/')
-                script='pgrep() { echo "101 102 103 104"; }; sleep() { :; }; kill() { echo "$*"; }; '+helper+'; stop_daemon_holders'
+                script='TMPDIR='+td+'; pgrep() { [ "$1" = -P ] || echo "101 102 103 104"; }; sleep() { :; }; kill() { echo "$*"; }; '+helper+'; stop_daemon_holders'
                 self.assertEqual(['-TERM 101','-TERM 102','-KILL 101','-KILL 102'],self.run_shell(script))
 
     def test_thermal_and_low_battery_notifications_are_deduplicated(self):

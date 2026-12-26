@@ -2,10 +2,10 @@
   "version": {
     "current": {
       "code": 0,
-      "output": "v1.0.9-ng (202610129)"
+      "output": "v1.0.10-ng (202612260)"
     }
   },
-  "module": "id=acc\ndomain=vr25\nname=Advanced Charging Controller NG (ACC-NG)\nversion=v1.0.9-ng\nversionCode=202610129\nauthor=Ricardo Pimentel; based on ACC by VR25\ndescription=Charging controller for AccA-NG. Applies charging limits and temperature settings configured in the app and keeps control active in the background.\nupdateJson=https://raw.githubusercontent.com/ricardojrgpimentel/ACC-NG/main/module.json\nngApiVersion=1\nupstreamVersionCode=202310160\nngConfigSchema=202310160\nngCapabilities=engine-state,atomic-config,partial-import,bounded-switch-test,info-key-value-si,capacity-six,resume-temperature,resume-temperature-override,manual-discharge-polarity,ng-notifications,power-limits-status,sensor-status",
+  "module": "id=acc\ndomain=vr25\nname=Advanced Charging Controller NG (ACC-NG)\nversion=v1.0.10-ng\nversionCode=202612260\nauthor=Ricardo Pimentel; based on ACC by VR25\ndescription=Charging controller for AccA-NG. Applies charging limits and temperature settings configured in the app and keeps control active in the background.\nupdateJson=https://raw.githubusercontent.com/ricardojrgpimentel/ACC-NG/main/module.json\nngApiVersion=1\nupstreamVersionCode=202310160\nngConfigSchema=202310160\nngCapabilities=engine-state,atomic-config,partial-import,bounded-switch-test,info-key-value-si,capacity-six,resume-temperature,resume-temperature-override,manual-discharge-polarity,ng-notifications,power-limits-status,sensor-status",
   "config": {
     "default": {
       "code": 0,
@@ -104,7 +104,7 @@
   },
   "sources": {
     "install.sh": "40d3b2bd62bf12391fcaa1a42e6411ad740c969521df1547e969cff94d687ad2",
-    "install/uninstall.sh": "68ac72b6d93d6b4af802b54045261412580e1075aabb87027a17d85f27660f5c",
+    "install/uninstall.sh": "bd6a34f1c3eb4e517e2c4b910ca5dadc3d9cc22a51de7359dc0160f51a92c46a",
     "install-tarball.sh": "6b4908a9f5159be15ace99f7e63c987c5c37fc2def197eb15954a26d721ff6d4",
     "install-online.sh": "b62f330877374c4b2c92dcaa054aa49719962481d0c70951854abb351174124c",
     "install/acca.sh": "77069460b46276db2260796c9623986f81f248b95bfd043258dcc06e2ff3c145",
@@ -122,7 +122,7 @@
     "install/control-write.sh": "335871d35819a787c536e87d47c6b96658f59ada2bcaa3aadebdd4d899e40b27",
     "install/set-ch-curr.sh": "a27a3388a2c75835c88ea4171c0d98fe84a543a290a7369a0181e80311076a95",
     "install/set-ch-volt.sh": "0457307c69d1ee965eed9f73824028c7a732edb58311a9e1f285392344633a36",
-    "install/accd.sh": "d3cd41512d05d678201e869a04146ed131b320c5401375bfe8015ca17cc53e61",
+    "install/accd.sh": "3aef465315416ac7826cb72ef9892e3fdb15bf3114d0ada779771c89a642c3f7",
     "install/ng-events.sh": "835849d54a8821d3796b0a67c7314faa9e5622aefefd30491ecf1faab9a94204",
     "install/misc-functions.sh": "7e70dfb463b5b11264ca74d2dc951f61ff28ce93b7917182b30ecffa6b6e5b23",
     "install/sensor-discovery.sh": "f593ca2ecb4b15c08ad487a5c9781a520366ab170958fbb179ccc59ae1bddd32",
