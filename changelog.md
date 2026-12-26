@@ -1,3 +1,13 @@
+# v1.0.10-ng
+
+- Restore charging when the daemon is stopped, restarted or uninstalled while it
+  holds the charge paused. It was killed after one second, while still in its
+  loop delay, so the phone was left not charging. It now reacts at once and has
+  up to eight seconds to turn the charging switch on again.
+- If the daemon does not finish, write the switch's ON values directly.
+- Run the daemon cleanup even when the stop signal interrupts its delay.
+- A full uninstall also removes the runtime files and the links in AccA-NG.
+
 # v1.0.9-ng (unplug calibration candidate, unreleased)
 
 - Do not retry ON verification when external power is explicitly disconnected.
